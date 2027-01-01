@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+artifacts/seq2seq.pt
+artifacts/train_report.json
+artifacts/eval_report.json
+data/private/

@@ -1,0 +1,2 @@
+# CPU-only PyTorch wheel (installed via the PyTorch CPU index in the Dockerfile).
+torch==2.5.1+cpu

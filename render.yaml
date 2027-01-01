@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: servicebook-ai-model
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: AI_MODEL_API_KEY
+        sync: false
+      - key: AI_MODEL_VERSION
+        value: sbrev-hybrid-v1
