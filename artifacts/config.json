@@ -1,0 +1,35 @@
+{
+  "model_version": "sbrev-hybrid-v1",
+  "architecture": {
+    "type": "gru-seq2seq-attention",
+    "embed_dim": 48,
+    "hidden_dim": 72,
+    "dropout": 0.1
+  },
+  "tokenizer": {
+    "vocab_size": 238,
+    "file": "tokenizer.json",
+    "max_input_len": 160,
+    "max_output_len": 80
+  },
+  "training": {
+    "preprocess_version": "preprocess-v1",
+    "dataset": "seed_reviews.jsonl",
+    "dataset_sha256": "f7fe8bfee18ab1d8da8dc2c203bbcc34a2930cba9c717630559a74426fa751c5",
+    "seed": 13,
+    "epochs": 12,
+    "learning_rate": 0.003,
+    "train_providers": 6,
+    "eval_providers": 2,
+    "train_examples": 6,
+    "cleaning_stats": {
+      "input": 50,
+      "pii_detected": 2,
+      "dropped_pii": 2,
+      "kept": 48
+    }
+  },
+  "artifacts": {
+    "checkpoint": "seq2seq.pt"
+  }
+}
